@@ -1,0 +1,8 @@
+id,type,Title,abstract,Year,score
+1,research,Deep Learning for Image Recognition,"This paper explores the application of deep learning techniques for image recognition tasks, achieving state-of-the-art results on benchmark datasets.",2021,0.956
+2,research,Quantum Computing Advances,"An overview of recent advancements in quantum computing, including new algorithms and hardware developments.",2022,0.892
+3,survey,Renewable Energy Systems,"A comprehensive review of renewable energy systems, focusing on solar and wind energy technologies.",2020,0.875
+4,research,Blockchain in Finance,"This study examines the impact of blockchain technology on the financial industry, highlighting its potential for improving security and transparency.",2021,1.034
+5,review,Artificial Intelligence Ethics,"An analysis of ethical considerations in the development and deployment of artificial intelligence systems.",2023,0.978
+6,research,5G Network Technologies,"An in-depth look at the technologies enabling 5G networks and their implications for future communication systems.",2022,0.912
+7,research,Climate Change Modeling,"This research presents new models for predicting climate change impacts based on various environmental factors.",2020,0.887
