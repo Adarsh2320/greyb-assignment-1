@@ -6,8 +6,8 @@ class DocumentResult(BaseModel):
     title: str
     abstract: str
     type: str
-    pub_year: int
-    citation_count: Optional[int]
+    year: int
+    citations: Optional[int]
     score: float
 
 class ClusterInfo(BaseModel):

@@ -1,5 +1,6 @@
 <template>
   <NuxtLink :to="`/paper/${paper.id}`" target="_blank">
+
     <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition cursor-pointer">
 
       <!-- Title -->
@@ -19,7 +20,7 @@
         </span>
 
         <span class="px-3 py-1 bg-gray-100 rounded-lg">
-          📅 Year: {{ paper.pub_year || "N/A" }}
+          📅 Year: {{ paper.year || "N/A" }}
         </span>
 
         <span class="px-3 py-1 bg-gray-100 rounded-lg">

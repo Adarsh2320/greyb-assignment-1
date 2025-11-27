@@ -1,7 +1,7 @@
 import axios from "axios";
 
 // Always use absolute URL for Nuxt SSR
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "http://127.0.0.1:8000/api";
 
 // Create axios instance
 const api = axios.create({
@@ -50,10 +50,11 @@ export async function getAnalytics() {
     const response = await api.get("/analytics");
     return response.data;
   } catch (err) {
-    console.error("Analytics API Error:", err.response?.data || err);
+    console.error("Analytics API Error:", err);
     throw err;
   }
 }
+
 
 /**
  * 📁 GET AVAILABLE FILTER OPTIONS

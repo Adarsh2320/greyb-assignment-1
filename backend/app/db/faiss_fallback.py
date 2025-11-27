@@ -9,8 +9,8 @@ from ..services.embedding_service import embed_documents
 
 class FAISSIndexEngine:
     def __init__(self):
-        self.index_path = "backend/data/faiss_index.bin"
-        self.data_path = "backend/data/abstracts.csv"
+        self.index_path = "data/faiss_index.bin"
+        self.data_path = "data/abstracts.csv"
         self.dimension = 384  # embedding size from model
         self.index = None
         self.data = None   # loaded dataframe

@@ -21,7 +21,7 @@
         </span>
 
         <span class="px-4 py-2 bg-gray-100 rounded-md">
-          📅 Year: {{ paper.pub_year || "N/A" }}
+          📅 Year: {{ paper.year || "N/A" }}
         </span>
 
         <span class="px-4 py-2 bg-gray-100 rounded-md">
@@ -29,7 +29,7 @@
         </span>
 
         <span class="px-4 py-2 bg-gray-100 rounded-md">
-          📚 Citations: {{ paper.citation_count ?? "N/A" }}
+          📚 Citations: {{ paper.citations ?? "N/A" }}
         </span>
 
       </div>
